@@ -2,10 +2,10 @@ Welcome to the gbay; Simple, Fast , Secure [PKI](PKI) made by [PKI Tools](http:/
 
 # Design
 Gbay has few main concepts for PKI
-* Cryptography Providers (To do PKI Operations)
-* Crypto Texts (Texts containing PKI data)
-* Crypto Files (PKI related files)
-* Encoded Texts
+* [Cryptography-Providers](Cryptography Providers) (To do PKI Operations)
+* [Crypto-Texts](Crypto Texts) (Texts containing PKI data)
+* [Crypto-Files](Crypto Files) (PKI related files)
+* [Encoding](Encoding) 
  
 # Crypto Operations
 You can
